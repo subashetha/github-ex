@@ -1,0 +1,5 @@
+/* Example of a CSS rule */
+h1 {
+  color: blue; /* Declaration 1: property is color, value is blue */
+  font-size: 24px; /* Declaration 2: property is font-size, value is 24px */
+}
